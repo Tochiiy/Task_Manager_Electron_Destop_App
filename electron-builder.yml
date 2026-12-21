@@ -1,0 +1,15 @@
+appId: com.taskmanager.app
+productName: Task Manager
+directories:
+  output: release
+files:
+  - outdir/**/*
+  - package.json
+# Local installers only; no auto-update feed.
+publish: null
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage
